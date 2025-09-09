@@ -1,0 +1,54 @@
+.InfoBox {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cardContainer {
+  width: 100%;
+  max-width: 360px;
+}
+
+.weather-card {
+  border-radius: 20px !important;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2) !important;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+.weather-img {
+  height: 180px;
+}
+
+.city-name {
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.weather-details p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Icon colors */
+.weather-icon.sunny {
+  color: orange;
+}
+.weather-icon.rainy {
+  color: blue;
+}
+.weather-icon.cloudy {
+  color: gray;
+}
+.weather-icon.cold {
+  color: lightblue;
+}

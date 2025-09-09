@@ -1,0 +1,30 @@
+.SearchBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.search-form {
+  text-align: center;
+  width: 100%;
+  max-width: 300px;
+}
+
+.SearchBox btn {
+  margin-top: 15px;
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  border-radius: 25px;
+  padding:  1px 25px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.SearchBox btn:hover {
+  transform: scale(1.05);
+}
+
+.error-text {
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+  animation: fadeIn 0.5s ease;
+}
